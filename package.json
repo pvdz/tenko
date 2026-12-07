@@ -17,7 +17,7 @@
     "eslump": "2.0.0",
     "meriyah": "1.9.4",
     "prettier": "1.18.2",
-    "terser": "4.3.3"
+    "terser": "4.8.2"
   },
   "repository": {
     "type": "git",
